@@ -1,0 +1,24 @@
+import type { Metadata } from "next";
+import "./globals.css";
+import '@fortawesome/fontawesome-svg-core/styles.css'
+
+export const metadata: Metadata = {
+  title: "Plantree",
+  description: "",
+};
+
+export default function RootLayout({
+  children,
+}: Readonly<{
+  children: React.ReactNode;
+}>) {
+  return (
+    <html lang="en">
+      <body
+        className={'bg-black '}
+      >
+        {children}
+      </body>
+    </html>
+  );
+}
